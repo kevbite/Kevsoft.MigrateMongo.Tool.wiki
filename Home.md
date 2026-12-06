@@ -1,6 +1,7 @@
-Database migrations for [MongoDB](https://www.mongodb.com/) in .NET. Write migrations in C# with the official
-[MongoDB C# driver](https://github.com/mongodb/mongo-csharp-driver), declare what your collections should look like,
-and apply both from the command line, your build server or your application.
+Database migrations for [MongoDB](https://www.mongodb.com/). Write migrations in C# with the official
+[MongoDB C# driver](https://github.com/mongodb/mongo-csharp-driver) or in [JavaScript](JavaScript-Migrations)
+with no .NET SDK at all, declare what your collections should look like, and apply both from the command line, your
+build server or your application.
 
 > [!NOTE]
 > These pages are published from the [`wiki/`](https://github.com/kevbite/Kevsoft.MigrateMongo.Tool/tree/main/wiki)
@@ -9,8 +10,9 @@ and apply both from the command line, your build server or your application.
 ## New here?
 
 1. [Installation](Installation): install the `migrate-mongo` tool.
-2. [Getting Started](Getting-Started): from nothing to an applied, inspected and rolled-back
-   migration against a local MongoDB.
+2. [Getting Started](Getting-Started) (C#) or
+   [Getting Started with JavaScript](Getting-Started-JavaScript): from nothing to an applied,
+   inspected and rolled-back migration against a local MongoDB.
 3. [Project Setup](Project-Setup): `init`, the `dotnet new` templates and using an existing project.
 
 ## I want to...
@@ -24,6 +26,8 @@ and apply both from the command line, your build server or your application.
 | [Customise the `create` template](Custom-Templates) | [Add a `$jsonSchema` validator](Validators) | [Run from my application](Running-from-Your-Application) |
 | [Adopt an existing database](Adopting-an-Existing-Database) | [Declare views](Views) | [Tunnel through an SSH bastion](SSH-Tunnels) |
 | [Fix a failed run](Troubleshooting) | [Clean up undeclared collections](Undeclared-Collections) | [Use AWS IAM authentication](AWS-IAM-Authentication) |
+| [Write migrations in JavaScript](JavaScript-Migrations) | | |
+| [Mix C# and JavaScript](Mixed-CSharp-and-JavaScript-Projects) | | |
 
 ## Look something up
 
@@ -31,16 +35,18 @@ and apply both from the command line, your build server or your application.
 - [Commands](Commands): every command and option.
 - [Exit Codes](Exit-Codes), [Build Errors](Build-Errors),
   [What Gets Stored](What-Gets-Stored) and [Packages](Packages).
+- [JavaScript API](JavaScript-API): everything a JavaScript migration or definition can use.
 
 ## Understand how it works
 
 - [How It Works](How-It-Works): the tool, your migrations project and why versions don't clash.
 - [Migrations vs Collection Definitions](Migrations-vs-Collection-Definitions): which to use when.
 - [Safety](Safety): locking, checksums, transactions and cancellation.
+- [The JavaScript Runtime](JavaScript-Runtime): where JavaScript runs and how it differs from Node.
 
 ## Requirements
 
-- A [.NET SDK](https://dotnet.microsoft.com/download), 10 or later, to build your migrations project. Running the tool
-  or a [bundle](Bundles) doesn't need .NET.
-- `MongoDB.Driver` 3.9 or later in your migrations project.
+- For C# migrations, a [.NET SDK](https://dotnet.microsoft.com/download), 10 or later, to build your migrations
+  project, and `MongoDB.Driver` 3.9 or later in it. JavaScript migrations, the tool and a
+  [bundle](Bundles) don't need .NET.
 - MongoDB 5.0 or later. Transactions need a replica set or sharded cluster.

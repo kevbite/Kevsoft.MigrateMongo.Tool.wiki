@@ -3,6 +3,8 @@ A migration is a C# class that changes your data once, in order, and records tha
 [collection definition](Managing-Collections) instead; see
 [Migrations vs Collection Definitions](Migrations-vs-Collection-Definitions).
 
+Writing them in JavaScript? See [JavaScript Migrations](JavaScript-Migrations).
+
 ## Creating one
 
 ```
@@ -116,3 +118,4 @@ already applied; both are reported by `validate`.
 - [Transactions](Transactions)
 - [Recording Results](Recording-Results)
 - [Getting Started](Getting-Started)
+- [JavaScript Migrations](JavaScript-Migrations) for the JavaScript equivalent

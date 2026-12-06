@@ -3,7 +3,8 @@
 **Get started**
 
 - [Installation](Installation)
-- [Getting Started](Getting-Started)
+- [Getting Started (C#)](Getting-Started)
+- [Getting Started with JavaScript](Getting-Started-JavaScript)
 - [Project Setup](Project-Setup)
 
 **Migrations**
@@ -14,6 +15,13 @@
 - [Dependency Injection](Dependency-Injection)
 - [Custom Templates](Custom-Templates)
 - [Adopting an Existing Database](Adopting-an-Existing-Database)
+
+**Using JavaScript**
+
+- [JavaScript Migrations](JavaScript-Migrations)
+- [Mixed C# and JavaScript Projects](Mixed-CSharp-and-JavaScript-Projects)
+- [JavaScript API](JavaScript-API)
+- [The JavaScript Runtime](JavaScript-Runtime)
 
 **Collections**
 
