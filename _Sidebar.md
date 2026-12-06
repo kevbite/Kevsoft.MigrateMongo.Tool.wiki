@@ -4,7 +4,7 @@
 
 - [Installation](Installation)
 - [Getting Started (C#)](Getting-Started)
-- [Getting Started with JavaScript](Getting-Started-JavaScript)
+- [Getting Started with JavaScript or TypeScript](Getting-Started-JavaScript)
 - [Project Setup](Project-Setup)
 
 **Migrations**
@@ -16,10 +16,10 @@
 - [Custom Templates](Custom-Templates)
 - [Adopting an Existing Database](Adopting-an-Existing-Database)
 
-**Using JavaScript**
+**Using JavaScript and TypeScript**
 
 - [JavaScript Migrations](JavaScript-Migrations)
-- [Mixed C# and JavaScript Projects](Mixed-CSharp-and-JavaScript-Projects)
+- [TypeScript Migrations](TypeScript-Migrations)
 - [JavaScript API](JavaScript-API)
 - [The JavaScript Runtime](JavaScript-Runtime)
 

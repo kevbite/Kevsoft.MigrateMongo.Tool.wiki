@@ -27,7 +27,6 @@ build server or your application.
 | [Adopt an existing database](Adopting-an-Existing-Database) | [Declare views](Views) | [Tunnel through an SSH bastion](SSH-Tunnels) |
 | [Fix a failed run](Troubleshooting) | [Clean up undeclared collections](Undeclared-Collections) | [Use AWS IAM authentication](AWS-IAM-Authentication) |
 | [Write migrations in JavaScript](JavaScript-Migrations) | | |
-| [Mix C# and JavaScript](Mixed-CSharp-and-JavaScript-Projects) | | |
 
 ## Look something up
 

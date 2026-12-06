@@ -14,7 +14,7 @@ Every command, with a page each for the details.
 | [`unlock`](Command-unlock) | Remove an expired (or, with `--force`, any) lock. | Yes |
 | [`history [id]`](Command-history) | Show the audit log. | No |
 | [`show <id>`](Command-show) | Show one migration or collection in detail. | No |
-| [`bundle`](Command-bundle) | Publish the migrations project as a self-contained executable. | No |
+| [`bundle`](Command-bundle) | Publish a C# migrations project as a self-contained executable. | No |
 | [`version`](Command-version) | Show the tool's version. | No |
 
 The commands that only read work with a read-only database user. The commands that write (`up`, `down`, `mark` and
@@ -30,7 +30,7 @@ These work with every command:
 | `-e`, `--env <name>` | Use an [environment](Configuration#environments) from the config file. |
 | `--json` | Write JSON lines instead of text. The last line is `{"type":"result","result":{...}}`. |
 | `--no-build` | Don't build the migrations project first; reuse the last build. Tool only. |
-| `--runner <path>` | Run a pre-built runner (a `.dll` or a [bundle](Bundles)) instead of building. Tool only. |
+| `--runner <path>` | Run a pre-built runner (a `.dll` or a [bundle](Bundles)) instead of building. C# projects only. Tool only. |
 | `--insecure-skip-host-key-check` | Don't verify the [SSH tunnel](SSH-Tunnels)'s host key. Avoid outside throwaway environments. |
 
 `migrate-mongo --help` and `migrate-mongo <command> --help` list them too.
