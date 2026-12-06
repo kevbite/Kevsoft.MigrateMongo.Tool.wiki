@@ -21,6 +21,10 @@ after [`stateCollection`](Configuration#migrations) (`_migrations` by default).
 }
 ```
 
+`source` is `csharp` for a C# migration, whose `origin` is its class, or `js` for a JavaScript or TypeScript one, whose
+`origin` is its file relative to [`scripts`](Configuration#migrations) (`migrations/20261014164028-add-email-index-to-users.ts`).
+The same goes for collection definitions.
+
 Before a migration runs, its state is set to `applying` (or `rollingBack`). If the process dies part-way through a
 migration that isn't in a transaction, the state stays there and later runs stop until you resolve it with
 [`mark`](Command-mark).
