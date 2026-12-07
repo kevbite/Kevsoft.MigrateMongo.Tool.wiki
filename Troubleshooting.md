@@ -37,8 +37,8 @@ Exit code `4`:
 
 Either revert the edit and write a new migration, or accept it with
 [`mark <id> --applied`](Command-mark), which stores the new checksum.
-[`onChecksumMismatch: warn`](Configuration#migrations) turns this into a warning. Whitespace and
-comments don't count as edits. See [Safety](Safety#checksums).
+[`onChecksumMismatch: warn`](Configuration#migrations) turns this into a warning. Whitespace,
+comments and line endings don't count as edits; changes to the helpers a migration uses aren't seen at all. See [Safety](Safety#checksums).
 
 ## A migration crashed part-way without a transaction
 
