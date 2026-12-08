@@ -3,6 +3,7 @@
 **Get started**
 
 - [Installation](Installation)
+- [Verifying Downloads](Verifying-Downloads)
 - [Getting Started (C#)](Getting-Started)
 - [Getting Started with JavaScript or TypeScript](Getting-Started-JavaScript)
 - [Project Setup](Project-Setup)

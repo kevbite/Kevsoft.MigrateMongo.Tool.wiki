@@ -118,6 +118,9 @@ already applied; both are reported by `validate`.
   from `init` and `dotnet new migratemongo` make
   [CA2016](https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2016) a warning, so missing
   ones are pointed out. See [Safety](Safety#cancellation).
+- **Review migrations like application code.** A C# migration is ordinary .NET code with no sandbox: it runs with the
+  rights of the user running it and the connection's full database rights, and building the project runs code too. See
+  [Trust model](JavaScript-Runtime#c-migrations).
 
 ## See also
 
